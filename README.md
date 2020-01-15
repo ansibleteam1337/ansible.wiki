@@ -44,4 +44,3 @@ _This section will be expanded upon later as more features of it are decided._
 
 i915 module params to look for
 * enable_gvt: Enable support for Intel GVT-g graphics virtualization host support
-* 
